@@ -798,6 +798,24 @@ File Description: Homepage for a portfolio website
             <h2>Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
+                    <span class="project-tag">AI • HR TECH</span>
+                    <h3>RecruitLens AI</h3>
+                    <p>
+                        AI hiring intelligence platform that parses résumés, scores every candidate on 18 explainable
+                        dimensions, and ranks the pool with evidence for each score. People make the decision; the AI
+                        shows its reasoning.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Claude API</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">pgvector</span>
+                        <span class="tech-tag">Kubernetes</span>
+                    </div>
+                    <a href="#" class="project-link" data-modal="recruitlens">Learn More →</a>
+                </div>
+
+                <div class="project-card">
                     <span class="project-tag">AI • FASHION</span>
                     <h3>StyleSnap</h3>
                     <p>
@@ -1002,6 +1020,54 @@ File Description: Homepage for a portfolio website
     </div>
 
     <!-- Project Modals -->
+    <div id="modal-recruitlens" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" data-close='recruitlens'>×</button>
+            <div class="modal-header">
+                <span class="project-tag">AI • HR TECH</span>
+                <h3>RecruitLens AI – Explainable Hiring Intelligence</h3>
+            </div>
+            <div class="modal-links" style="margin-bottom: 1.5rem;">
+                <a href="https://github.com/Aakash-2010/recruitlens-ai" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
+            </div>
+            <div class="modal-section">
+                <h4>Overview</h4>
+                <p>
+                    RecruitLens AI helps HR teams evaluate candidates at scale. Upload résumés against a job, and it
+                    parses them, scores every candidate on 18 explainable dimensions, and ranks the pool, without ever
+                    saying "hire" or "reject". Every score comes with its evidence, so recruiters stay in control.
+                </p>
+            </div>
+            <div class="modal-section">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>PDF/DOCX résumé parsing into structured profiles: skills, experience, education</li>
+                    <li>Claude-powered extraction of required and nice-to-have skills from job descriptions</li>
+                    <li>Explainable scoring across 18 dimensions (technical match, learning velocity, leadership…)</li>
+                    <li>Re-rankable profiles: balanced, technical, leadership or growth</li>
+                    <li>Background batch analysis with live progress tracking</li>
+                    <li>Semantic candidate search with local BGE embeddings and pgvector</li>
+                    <li>Private per-user workspaces, a master admin role, and a full audit trail</li>
+                </ul>
+            </div>
+            <div class="modal-section">
+                <h4>Technical Stack</h4>
+                <p>
+                    <strong>Frontend:</strong> Next.js 15, TypeScript, Tailwind CSS, shadcn/ui, React Query<br>
+                    <strong>Backend:</strong> FastAPI (Python 3.11), async SQLAlchemy, Alembic<br>
+                    <strong>Data:</strong> PostgreSQL 16 + pgvector, Redis 7, AWS S3<br>
+                    <strong>AI:</strong> Claude API, BAAI/bge-large-en-v1.5 embeddings<br>
+                    <strong>DevOps:</strong> Docker, Kubernetes + Helm, Jenkins CI/CD<br>
+                    <strong>Monitoring:</strong> Prometheus, Grafana, Loki, Alertmanager
+                </p>
+            </div>
+            <div class="modal-section">
+                <h4>Project Duration</h4>
+                <p>November 2026</p>
+            </div>
+        </div>
+    </div>
+
     <div id="modal-stylesnap" class="modal">
         <div class="modal-content">
             <button class="close-modal" data-close='stylesnap'>×</button>
